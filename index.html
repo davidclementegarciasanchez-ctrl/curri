@@ -30,11 +30,10 @@
         <!-- Columna Izquierda (Sidebar) -->
         <aside class="bg-slate-900 text-slate-300 p-6 sm:p-8 flex flex-col justify-between space-y-8">
             <div class="space-y-6">
-                <!-- Espacio para Foto de perfil -->
+                <!-- Foto de perfil -->
                 <div class="flex flex-col items-center text-center">
                     <div class="w-28 h-28 rounded-full bg-slate-800 border-4 border-indigo-500 overflow-hidden shadow-md mb-3 flex items-center justify-center">
-                        <!-- Reemplaza "foto.jpg" con el nombre o ruta de tu archivo de foto -->
-                       <img src="src/foto.png" alt="Foto de DAVID CLEMENTE GARCIA SANCHEZ" class="w-full h-full object-cover object-top">
+                        <img src="src/foto.png" alt="Foto de DAVID CLEMENTE GARCIA SANCHEZ" class="w-full h-full object-cover object-top">
                     </div>
                     <h1 class="text-xl font-bold text-white leading-tight">DAVID CLEMENTE GARCIA SANCHEZ</h1>
                     <p class="text-indigo-400 font-medium text-sm mt-1">Ingeniería Informática</p>
@@ -48,7 +47,7 @@
                     <ul class="space-y-2.5 text-sm">
                         <li class="flex items-center gap-3 break-all">
                             <i class="fa-solid fa-envelope text-indigo-400 w-4 text-center"></i>
-                            <span>davinchis@gmail.com</span>
+                            <a href="mailto:davinchis@gmail.com" class="hover:text-white">davinchis@gmail.com</a>
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fa-solid fa-phone text-indigo-400 w-4 text-center"></i>
@@ -56,34 +55,67 @@
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fa-solid fa-location-dot text-indigo-400 w-4 text-center"></i>
-                            <span>México</span>
+                            <span>Estado de México, México</span>
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fa-brands fa-linkedin text-indigo-400 w-4 text-center"></i>
-                            <a href="#" class="hover:text-white underline">linkedin.com/in/david</a>
+                            <a href="https://linkedin.com/in/david" target="_blank" class="hover:text-white underline">linkedin.com/in/david</a>
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fa-brands fa-github text-indigo-400 w-4 text-center"></i>
-                            <a href="#" class="hover:text-white underline">github.com/david</a>
+                            <a href="https://github.com/davidclementegarciasanchez-ctrl" target="_blank" class="hover:text-white underline">github.com/davidclemente...</a>
                         </li>
                     </ul>
                 </div>
 
                 <hr class="border-slate-800">
 
-                <!-- Habilidades y Competencias -->
+                <!-- Habilidades Técnicas -->
                 <div class="space-y-3">
-                    <h2 class="text-xs font-semibold tracking-wider text-slate-400 uppercase">Habilidades y Competencias</h2>
+                    <h2 class="text-xs font-semibold tracking-wider text-slate-400 uppercase">Habilidades Técnicas</h2>
+                    <div class="space-y-2">
+                        <p class="text-[11px] font-semibold text-slate-400">Lenguajes y Web</p>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">Python</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">JavaScript</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">TypeScript</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">C++</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">HTML / Tailwind</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">FastAPI</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">Astro</span>
+                        </div>
+
+                        <p class="text-[11px] font-semibold text-slate-400 pt-1">Bases de Datos y Herramientas</p>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">MySQL</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">SQLite</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">Git / GitHub</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">Redes / Cisco</span>
+                        </div>
+
+                        <p class="text-[11px] font-semibold text-slate-400 pt-1">Electrónica y Embebidos</p>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">ESP32</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">RFID (MFRC522)</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">DFPlayer Mini</span>
+                            <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md border border-slate-700">Sensores</span>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="border-slate-800">
+
+                <!-- Habilidades Personales y Competencias -->
+                <div class="space-y-3">
+                    <h2 class="text-xs font-semibold tracking-wider text-slate-400 uppercase">Competencias Personales</h2>
                     <div class="flex flex-wrap gap-1.5">
-                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Manejo emocional</span>
-                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Salud y felicidad</span>
-                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Proyectos de software y Prototipos</span>
+                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Trabajo en equipo</span>
+                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Resolución de problemas</span>
                         <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Aprendizaje basado en problemas</span>
-                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Plan de carrera</span>
+                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Manejo emocional</span>
                         <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Relaciones industriales</span>
-                        <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md">JavaScript</span>
-                        <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md">Python</span>
-                        <span class="bg-slate-800 text-slate-200 text-xs px-2.5 py-1 rounded-md">C++</span>
+                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Adaptabilidad</span>
+                        <span class="bg-indigo-900/60 text-indigo-200 text-xs px-2.5 py-1 rounded-md border border-indigo-700/50">Plan de carrera</span>
                     </div>
                 </div>
 
@@ -119,41 +151,93 @@
                     <i class="fa-solid fa-user text-indigo-600"></i> Perfil Profesional
                 </h2>
                 <p class="text-slate-600 text-sm leading-relaxed">
-                    Estudiante de Ingeniería Informática enfocado en el desarrollo de software eficiente, la creación de prototipos tecnológicos y la resolución de problemas complejas mediante metodologías activas. Con sólidas competencias en relaciones industriales, inteligencia emocional y planificación estratégica de carrera.
+                    Estudiante de quinto semestre de Ingeniería Informática enfocado en el desarrollo de software full-stack, bases de datos relacionales y creación de prototipos tecnológicos que integran hardware y software. Experiencia en la resolución de problemas complejos mediante metodologías activas, con sólidas competencias en relaciones industriales, inteligencia emocional, trabajo en equipo y planificación estratégica de carrera.
                 </p>
             </div>
 
             <hr class="border-slate-200">
 
-            <!-- Experiencia / Proyectos Académicos -->
-            <div class="space-y-4">
+            <!-- Experiencia y Proyectos -->
+            <div class="space-y-5">
                 <h2 class="text-lg font-bold text-slate-900 uppercase tracking-wide flex items-center gap-2">
                     <i class="fa-solid fa-briefcase text-indigo-600"></i> Experiencia y Proyectos
                 </h2>
 
                 <div class="space-y-6">
-                    <!-- Item 1 -->
-                    <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1">
+                    <!-- Proyecto Integrador: Lotería Mazahua Digital -->
+                    <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1.5">
                         <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
-                            <h3 class="font-bold text-slate-800 text-base">Desarrollo de Software y Prototipos</h3>
-                            <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full w-fit mt-1 sm:mt-0">2025 - Presente</span>
+                            <h3 class="font-bold text-slate-800 text-base">Lotería Mazahua Digital con RFID</h3>
+                            <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full w-fit mt-1 sm:mt-0">2026</span>
                         </div>
-                        <p class="text-xs font-semibold text-slate-500">Proyectos Académicos y Personales</p>
-                        <p class="text-slate-600 text-sm pt-1">
-                            Diseño, prototipado e implementación de soluciones digitales mediante metodologías de aprendizaje basado en problemas.
-                        </p>
+                        <p class="text-xs font-semibold text-slate-500">Proyecto Integrador · Hardware y Software Educativo</p>
+                        <ul class="list-disc list-inside text-slate-600 text-sm space-y-1 pt-1">
+                            <li>Desarrollo de aplicación interactiva bilingüe (español y mazahua) mediante tarjetas físicas, imágenes y audio.</li>
+                            <li>Integración de microcontrolador ESP32 con lector RFID MFRC522 para identificar 54 tarjetas mediante sus códigos UID.</li>
+                            <li>Incorporación de módulo DFPlayer Mini y memoria microSD para reproducción de audio en lengua mazahua.</li>
+                            <li>Gestión de base de datos relacional en MySQL y SQLite conectada a backend en Python (FastAPI) y frontend en Astro.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1 pt-1">
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">ESP32</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">RFID MFRC522</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">DFPlayer Mini</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">FastAPI</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">MySQL / SQLite</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">Astro</span>
+                        </div>
                     </div>
 
-                    <!-- Item 2 -->
-                    <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1">
+                    <!-- Proyecto: Desarrollo Web y Bases de Datos -->
+                    <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1.5">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
+                            <h3 class="font-bold text-slate-800 text-base">Desarrollo Web Full-Stack y Bases de Datos</h3>
+                            <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full w-fit mt-1 sm:mt-0">2025 - Presente</span>
+                        </div>
+                        <p class="text-xs font-semibold text-slate-500">Proyectos Académicos y Portafolio de Sistemas</p>
+                        <ul class="list-disc list-inside text-slate-600 text-sm space-y-1 pt-1">
+                            <li>Construcción de APIs REST y sistemas CRUD completos (gestión de biblioteca y carpintería) con Python, FastAPI y SQLAlchemy.</li>
+                            <li>Diseño y administración de bases de datos relacionales en MySQL con autenticación segura y validación de datos.</li>
+                            <li>Desarrollo de interfaces web responsivas utilizando Astro, TypeScript, HTML, JavaScript y Tailwind CSS.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1 pt-1">
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">Python</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">FastAPI</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">MySQL</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">Astro</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto: Robótica y Prototipos -->
+                    <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1.5">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
+                            <h3 class="font-bold text-slate-800 text-base">Prototipos Electrónicos y Robótica</h3>
+                            <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full w-fit mt-1 sm:mt-0">2025</span>
+                        </div>
+                        <p class="text-xs font-semibold text-slate-500">Actividades Tecnológicas y Prácticas de Laboratorio</p>
+                        <ul class="list-disc list-inside text-slate-600 text-sm space-y-1 pt-1">
+                            <li>Diseño, programación y calibración de prototipos con microcontroladores, sensores y control de actuadores.</li>
+                            <li>Implementación de comunicación serial entre hardware embebido y aplicaciones de software.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-1 pt-1">
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">C++</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">ESP32</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">Sensores</span>
+                            <span class="text-[11px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-medium">Electrónica básica</span>
+                        </div>
+                    </div>
+
+                    <!-- Experiencia: Gestión y Relaciones Industriales -->
+                    <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1.5">
                         <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
                             <h3 class="font-bold text-slate-800 text-base">Gestión de Procesos y Relaciones Industriales</h3>
                             <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full w-fit mt-1 sm:mt-0">2024 - 2025</span>
                         </div>
-                        <p class="text-xs font-semibold text-slate-500">Área Tecnológica</p>
-                        <p class="text-slate-600 text-sm pt-1">
-                            Aplicación de conceptos de relaciones industriales y dinámicas de equipo enfocado en entornos de alto desempeño.
-                        </p>
+                        <p class="text-xs font-semibold text-slate-500">Área Tecnológica y Dinámicas Organizacionales</p>
+                        <ul class="list-disc list-inside text-slate-600 text-sm space-y-1 pt-1">
+                            <li>Aplicación de conceptos de relaciones industriales, comunicación efectiva y dinámicas de equipo en entornos de alto desempeño.</li>
+                            <li>Organización de tareas, cumplimiento de objetivos y adaptación a distintos entornos de trabajo colaborativo.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -169,12 +253,45 @@
                 <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1">
                     <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
                         <h3 class="font-bold text-slate-800 text-base">Ingeniería Informática</h3>
-                        <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full w-fit mt-1 sm:mt-0">En curso</span>
+                        <span class="text-xs font-medium text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full w-fit mt-1 sm:mt-0">5.º Semestre · En curso</span>
                     </div>
-                    <p class="text-xs font-semibold text-slate-500">Instituto Tecnológico / Universidad</p>
+                    <p class="text-xs font-semibold text-slate-500">Tecnológico Nacional de México (TecNM) · TES San Felipe del Progreso</p>
                     <p class="text-slate-600 text-sm pt-1">
-                        Formación integral en sistemas computacionales, arquitectura de software y optimización.
+                        Formación integral en desarrollo de software, arquitectura de sistemas computacionales, bases de datos, sistemas operativos y redes de telecomunicaciones.
                     </p>
+                </div>
+            </div>
+
+            <hr class="border-slate-200">
+
+            <!-- Cursos y Formación Complementaria -->
+            <div class="space-y-4">
+                <h2 class="text-lg font-bold text-slate-900 uppercase tracking-wide flex items-center gap-2">
+                    <i class="fa-solid fa-certificate text-indigo-600"></i> Cursos y Certificaciones
+                </h2>
+
+                <div class="space-y-4">
+                    <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
+                            <h3 class="font-bold text-slate-800 text-sm">Certificación Universitaria en Google Gemini</h3>
+                            <span class="text-xs font-medium text-slate-500">2026</span>
+                        </div>
+                        <p class="text-xs text-slate-500">Google / Tecnológico Nacional de México (TecNM)</p>
+                        <p class="text-slate-600 text-xs pt-0.5">
+                            Aplicación de herramientas de inteligencia artificial generativa para productividad, análisis y desarrollo académico.
+                        </p>
+                    </div>
+
+                    <div class="relative pl-4 border-l-2 border-indigo-500 space-y-1">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
+                            <h3 class="font-bold text-slate-800 text-sm">Fundamentos de Redes y Telecomunicaciones</h3>
+                            <span class="text-xs font-medium text-slate-500">2026</span>
+                        </div>
+                        <p class="text-xs text-slate-500">Prácticas de Laboratorio y Configuración de Equipos</p>
+                        <p class="text-slate-600 text-xs pt-0.5">
+                            Configuración básica de routers Cisco IOS, conectividad de redes locales, cableado estructurado y análisis de cobertura inalámbrica.
+                        </p>
+                    </div>
                 </div>
             </div>
 
